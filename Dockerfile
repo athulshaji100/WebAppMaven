@@ -1,4 +1,7 @@
-FROM tomcat:latest
-LABEL maintainer="HaiderTelusko"
+FROM tomcat:10.1-jdk17
+
+LABEL maintainer="Athul Shaji"
+
 EXPOSE 8080
-COPY target/WebAppProject1-0.0.1.war /usr/local/tomcat/webapps?
+
+COPY target/*.war /usr/local/tomcat/webapps/ROOT.war
