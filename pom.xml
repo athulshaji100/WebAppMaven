@@ -14,7 +14,7 @@
     </parent>
 
     <groupId>com.telusko</groupId>
-    <artifactId>WebAppProject1</artifactId>
+    <artifactId>WebAppProject</artifactId>
     <version>0.0.1</version>
     <packaging>war</packaging>
 
@@ -29,12 +29,6 @@
         <sonar.projectKey>WebAppProject1</sonar.projectKey>
         <sonar.projectName>WebAppProject1</sonar.projectName>
         <sonar.sourceEncoding>UTF-8</sonar.sourceEncoding>
-
-        <!-- SonarQube Server URL -->
-        <sonar.host.url>http://15.252.136.105:9000</sonar.host.url>
-
-        <!-- SonarQube Authentication Token -->
-        <sonar.token>$sqa_c6afea3b0f89c479020c2d39067610b5a1b78c63</sonar.token>
 
     </properties>
 
